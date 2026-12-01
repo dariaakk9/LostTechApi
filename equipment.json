@@ -1,0 +1,82 @@
+[
+  {
+    "Id": 1,
+    "Title": "Meta Quest 3",
+    "Category": "VR",
+    "SerialNumber": "VR-001",
+    "PricePerDay": 1200,
+    "IsRented": true,
+    "Renter": "\u0410\u043B\u0435\u043A\u0441\u0430\u043D\u0434\u0440 \u0418\u0432\u0430\u043D\u043E\u0432",
+    "RentalDays": 5
+  },
+  {
+    "Id": 2,
+    "Title": "PlayStation 5",
+    "Category": "Console",
+    "SerialNumber": "PS5-002",
+    "PricePerDay": 1500,
+    "IsRented": true,
+    "Renter": "\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD \uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD",
+    "RentalDays": 3
+  },
+  {
+    "Id": 3,
+    "Title": "DJI Mini 4 Pro",
+    "Category": "Drone",
+    "SerialNumber": "DJI-003",
+    "PricePerDay": 2200,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 4,
+    "Title": "Sony A6400",
+    "Category": "Camera",
+    "SerialNumber": "SNY-004",
+    "PricePerDay": 1800,
+    "IsRented": true,
+    "Renter": "\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD \uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD",
+    "RentalDays": 5
+  },
+  {
+    "Id": 5,
+    "Title": "Lenovo Legion 5",
+    "Category": "Laptop",
+    "SerialNumber": "LNV-005",
+    "PricePerDay": 1600,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 6,
+    "Title": "Epson EB-FH06",
+    "Category": "Projector",
+    "SerialNumber": "EPS-006",
+    "PricePerDay": 1400,
+    "IsRented": true,
+    "Renter": "\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD \uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD",
+    "RentalDays": 2
+  },
+  {
+    "Id": 7,
+    "Title": "Xbox Series X",
+    "Category": "Console",
+    "SerialNumber": "XBX-007",
+    "PricePerDay": 1400,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 8,
+    "Title": "GoPro HERO13",
+    "Category": "Action Camera",
+    "SerialNumber": "GPR-008",
+    "PricePerDay": 900,
+    "IsRented": true,
+    "Renter": "\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD \uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD",
+    "RentalDays": 4
+  }
+]
